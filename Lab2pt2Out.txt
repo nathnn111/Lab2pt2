@@ -1,0 +1,16 @@
+Type in your first name: Nathan
+Type in your middle name: Pineda
+Type in your last name: Ocampo
+
+My name is: Nathan Pineda Ocampo
+My initials are: NPO
+Enter a city: San Diego
+The city entered has: 9 chars
+Upper case: SAN DIEGO
+Lower case: san diego
+First character: S
+Type meal amount: $15.00
+
+The tax is: $1.01
+The tip amount is: $3.20
+The meal cost with tax and tip is: $19.22Type in your first name: 
